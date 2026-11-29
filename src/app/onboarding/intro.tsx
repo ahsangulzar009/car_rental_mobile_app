@@ -22,19 +22,21 @@ const IntroScreen = () => {
         ]}
         style={StyleSheet.absoluteFill}
       />
-      <SafeAreaView className='flex-1 justify-between px-[22px] pt-[20px] pb-[30px]'>
+      <SafeAreaView className='flex-1 justify-between px-[22px] pt-[10px] pb-[30px]'>
         <Image
           source={require("@/assets/images/logos/logo.png")}
           className='rounded-full mt-[15px]'
-          style={{width: 72, height: 72}}
+          style={{ width: 70, height: 70 }}
         />
 
-        <View className='flex-1 justify-center'>
-          <Text className='text-[#fff] text-[54px] font-semibold leading-[60px]'>Let's Start {"\n"} A New Experience {"\n"} With Car rental.</Text>
+        <View className='flex-1 mt-10'>
+          <Text className='text-[#fff] text-[40px] font-bold'>
+            Let's Start {"\n"}A New Experience{"\n"}With Car rental.
+          </Text>
         </View>
 
         <View>
-          <Text className='text-[#F5F5F5] text-[19px] leading-[30px] mb-[30px]'>
+          <Text className='text-[#F5F5F5] text-xl leading-[30px] mb-[30px]'>
             Discover your next adventure with Qent.
             we're  here to provide you with a seamless
             car rental experience. Let's get started
@@ -45,9 +47,9 @@ const IntroScreen = () => {
             <View className='w-[28px] h-[12px] rounded-lg bg-[#BFC5CC] mx-[3px] ' />
           </View>
 
-          <View className="mt-[30px]">
+          <View className="mt-[30px] mb-5">
             <TouchableOpacity
-              className="bg-[#232B2B] rounded-xl justify-center items-center h-12"
+              className="bg-[#232B2B] rounded-3xl justify-center items-center h-16"
               activeOpacity={0.7}
               onPress={() => router.replace("/(auth)/login")}
             >
