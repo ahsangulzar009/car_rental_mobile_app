@@ -63,13 +63,7 @@ const LoginScreen = () => {
           <Text>Forgot Password</Text>
         </TouchableOpacity>
       </View>
-
-      {/* <PrimaryButton
-        title="Login"
-        onPress={()=>router.replace("/(tabs)")}
-
-      /> */}
-
+      
       <View className="mt-[30px]">
         <TouchableOpacity
           className="bg-[#232B2B] rounded-xl justify-center items-center h-12"
