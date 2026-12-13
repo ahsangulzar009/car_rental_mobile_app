@@ -1,5 +1,4 @@
 import { View, Text, ScrollView, Pressable } from 'react-native'
-import React from 'react'
 import { useRouter } from 'expo-router'
 import { SafeAreaView } from 'react-native-safe-area-context'
 import Header from '@/components/details/Header'
